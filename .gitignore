@@ -8,4 +8,7 @@ __pycache__/
 .env
 .env.*
 !.env.example
+.agents/
+demo/
+tests/
 artifacts/
